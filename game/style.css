@@ -1,0 +1,13 @@
+/* Sunny Patch v5 — page chrome around the canvas; the game draws itself. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #2e4a22; font-family: sans-serif; }
+main { max-width: 1280px; margin: 0 auto; padding: 8px; }
+canvas { display: block; width: 100%; height: auto; border-radius: 12px; background: #79c25e; }
+.toolbar { display: flex; gap: 10px; align-items: center; margin-top: 8px; }
+.toolbar button {
+  padding: 10px 18px; border: none; border-radius: 8px; cursor: pointer;
+  background: #ffd94a; color: #4a3b28; font-weight: bold; font-size: 15px;
+}
+.toolbar button:hover { background: #ffe27a; }
+.hint { color: #dfe8c8; font-size: 13px; }
+.about { color: #cfe0b8; font-size: 13px; line-height: 1.5; max-width: 900px; }
